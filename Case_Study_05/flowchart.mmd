@@ -1,0 +1,10 @@
+flowchart TD
+A([Start]) --> B[Read product stock records]
+B --> C[Calculate expected closing stock]
+C --> D[Compare physical and expected stock]
+D --> E[Calculate discrepancy]
+E --> F[Calculate replenishment quantity]
+F --> G{More products?}
+G -- Yes --> B
+G -- No --> H[Display reconciliation report]
+H --> I([Stop])

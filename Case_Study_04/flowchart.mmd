@@ -1,0 +1,10 @@
+flowchart TD
+A([Start]) --> B[Read attended and conducted classes]
+B --> C{Input valid?}
+C -- No --> D[Display invalid data]
+C -- Yes --> E[Calculate current percentage]
+E --> F[Loop until 75 percent reached at full attendance]
+F --> G[Loop until 75 percent reached at 80 percent future attendance]
+G --> H[Display required classes]
+D --> I([Stop])
+H --> I

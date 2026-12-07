@@ -1,0 +1,11 @@
+flowchart TD
+A([Start]) --> B[Read product records]
+B --> C[Calculate subtotal and category rates]
+C --> D{Subtotal >= 5000?}
+D -- Yes --> E[Calculate 10 percent discount capped at 1000]
+D -- No --> F[Set discount to zero]
+E --> G[Apply discount proportionally]
+F --> G
+G --> H[Calculate category taxes]
+H --> I[Print itemized invoice]
+I --> J([Stop])

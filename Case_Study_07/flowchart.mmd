@@ -1,0 +1,12 @@
+flowchart TD
+A([Start]) --> B[Read shift tuples]
+B --> C[Select a pair using nested loops]
+C --> D{Same employee and day?}
+D -- No --> G{More pairs?}
+D -- Yes --> E{Time intervals overlap?}
+E -- Yes --> F[Report conflict]
+E -- No --> G
+F --> G
+G -- Yes --> C
+G -- No --> H[Display conflict summary]
+H --> I([Stop])

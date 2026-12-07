@@ -1,0 +1,11 @@
+flowchart TD
+A([Start]) --> B[Read applicant details]
+B --> C{All eligibility rules pass?}
+C -- No --> D[Record rejection reasons]
+C -- Yes --> E[Add to eligible list]
+D --> F{More applicants?}
+E --> F
+F -- Yes --> B
+F -- No --> G[Sort by marks, attendance and income]
+G --> H[Display eligibility and ranking]
+H --> I([Stop])

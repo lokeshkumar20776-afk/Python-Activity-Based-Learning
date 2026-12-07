@@ -1,0 +1,11 @@
+flowchart TD
+A([Start]) --> B[Read candidate details]
+B --> C{All minimum criteria met?}
+C -- No --> F{More candidates?}
+C -- Yes --> D[Calculate weighted score]
+D --> E[Store candidate and score]
+E --> F
+F -- Yes --> B
+F -- No --> G[Sort by score and tie-break rules]
+G --> H[Display candidate ranking]
+H --> I([Stop])

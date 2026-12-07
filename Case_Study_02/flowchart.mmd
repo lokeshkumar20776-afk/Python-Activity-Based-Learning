@@ -1,0 +1,14 @@
+flowchart TD
+A([Start]) --> B[Read salary inputs]
+B --> C[Calculate allowances and overtime]
+C --> D[Calculate gross salary]
+D --> E{Gross <= 20000?}
+E -- Yes --> F[Apply 5 percent deduction]
+E -- No --> G{Gross <= 40000?}
+G -- Yes --> H[Apply first two slabs]
+G -- No --> I[Apply all progressive slabs]
+F --> J[Calculate net salary]
+H --> J
+I --> J
+J --> K[Print salary statement]
+K --> L([Stop])

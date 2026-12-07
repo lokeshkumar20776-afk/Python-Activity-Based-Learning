@@ -1,0 +1,12 @@
+flowchart TD
+A([Start]) --> B[Read candidate details and quota]
+B --> C{Marks, attendance and income eligible?}
+C -- Yes --> D[Add candidate to qualified list]
+C -- No --> E[Skip candidate]
+D --> F{More candidates?}
+E --> F
+F -- Yes --> B
+F -- No --> G[Sort qualified candidates]
+G --> H[Select first quota candidates]
+H --> I[Display selected and waitlisted candidates]
+I --> J([Stop])

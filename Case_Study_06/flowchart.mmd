@@ -1,0 +1,11 @@
+flowchart TD
+A([Start]) --> B[Read student names, subjects and marks matrix]
+B --> C[Calculate each student's total and average]
+C --> D[Calculate each subject's column average]
+D --> E{Subject average < 50?}
+E -- Yes --> F[Flag low-average subject]
+E -- No --> G[Continue analysis]
+F --> G
+G --> H[Find student with highest total]
+H --> I[Display matrix analysis]
+I --> J([Stop])

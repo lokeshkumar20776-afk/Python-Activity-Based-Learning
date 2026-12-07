@@ -1,0 +1,16 @@
+flowchart TD
+A([Start]) --> B[Read student marks, attendance and prerequisites]
+B --> C[Check every subject mark]
+C --> D{Any subject below 40?}
+D -- Yes --> E[Record subject failure]
+D -- No --> F[Check attendance]
+E --> F
+F --> G{Attendance >= 75 percent?}
+G -- No --> H[Record attendance issue]
+G -- Yes --> I[Check prerequisite completion]
+H --> I
+I --> J{All prerequisites complete?}
+J -- No --> K[Record prerequisite issue]
+J -- Yes --> L[Display progression decision]
+K --> L
+L --> M([Stop])
